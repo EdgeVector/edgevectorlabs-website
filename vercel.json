@@ -2,12 +2,12 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://edgevector.org/",
+      "destination": "https://www.edgevector.org/?utm_source=edgevectorlabs_com&utm_medium=redirect",
       "permanent": true
     },
     {
       "source": "/(.*)",
-      "destination": "https://edgevector.org/$1",
+      "destination": "https://www.edgevector.org/$1",
       "permanent": true
     }
   ]
