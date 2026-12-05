@@ -4,10 +4,10 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Edge Vector Labs — Makers of The LastDB and Exemem</title>
-        <meta name="description" content="Edge Vector Labs builds and operates The LastDB, the local-first database you build your own tool stack on, and Exemem, its cloud companion for backup, sync, and delivering data slices." />
+        <title>Edge Vector Labs — Makers of The LastDB and LastDB Cloud</title>
+        <meta name="description" content="Edge Vector Labs builds and operates The LastDB, the local-first database you build your own tool stack on, and LastDB Cloud, its cloud companion for backup, sync, and delivering data slices." />
         <meta property="og:title" content="Edge Vector Labs" />
-        <meta property="og:description" content="Makers of The LastDB and Exemem." />
+        <meta property="og:description" content="Makers of The LastDB and LastDB Cloud." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://edgevectorlabs.com/" />
         <meta property="og:site_name" content="Edge Vector Labs" />
@@ -28,7 +28,7 @@ export default function Home() {
         <span className="hero-title-line">LABS</span>
       </div>
       <hr className="decorative-rule" aria-hidden="true" />
-      <h1 className="tagline">Makers of The LastDB and Exemem.</h1>
+      <h1 className="tagline">Makers of The LastDB and LastDB Cloud.</h1>
       <hr className="decorative-rule" aria-hidden="true" />
 
       <p>We build software for <span className="bold">personal data ownership</span>: a database
@@ -43,14 +43,14 @@ export default function Home() {
             <p>The last database you'll ever need for your personal data. Local-first and yours
             by design: your files, notes, and app data become one queryable brain on your device —
             with every tool you use, including the ones you write, built on top of it.
-            First-run install instructions are at https://thelastdb.com/llms.txt.</p>
-            <p><a className="link-btn" href="https://thelastdb.com/">[thelastdb.com]</a></p>
+            First-run install instructions are at https://lastdb.io/llms.txt.</p>
+            <p><a className="link-btn" href="https://lastdb.io/">[lastdb.io]</a></p>
           </div>
           <div className="card">
-            <p><span className="label label-green">EXEMEM</span></p>
+            <p><span className="label label-green">LASTDB CLOUD</span></p>
             <p>The cloud companion to The LastDB. Backup, multi-device sync, and delivery — hand
             curated slices of your database to the people and apps you choose, on your terms.</p>
-            <p><a className="link-btn" href="https://exemem.com/">[exemem.com]</a></p>
+            <p><a className="link-btn" href="https://lastdb.io/cloud">[lastdb.io/cloud]</a></p>
           </div>
         </div>
       </section>
@@ -59,8 +59,8 @@ export default function Home() {
         <p>© 2026 Edge Vector Labs LLC</p>
         <p>
           <a className="link-btn" href="mailto:contact@edgevector.org">[Contact]</a>
-          <a className="link-btn" href="https://thelastdb.com/">[The LastDB]</a>
-          <a className="link-btn" href="https://exemem.com/">[Exemem]</a>
+          <a className="link-btn" href="https://lastdb.io/">[The LastDB]</a>
+          <a className="link-btn" href="https://lastdb.io/cloud">[LastDB Cloud]</a>
         </p>
       </footer>
     </>
